@@ -34,7 +34,7 @@ python -m streamlit run app.py
 
 ### 재현 성공 확인
 
-왼쪽 사이드바에서 **샘플 데이터 사용**을 선택하고, `data/와이어_하네스_RAG전용_운영데이터.pdf`를 PDF 업로드 칸에 올린 뒤 **AI 운영지원** 탭에서 질문합니다.
+왼쪽 사이드바에서 **샘플 데이터 사용**을 선택하고, `data/wire_harness_rag_data.pdf`를 PDF 업로드 칸에 올린 뒤 **AI 운영지원** 탭에서 질문합니다.
 
 | 질문 | 기대 결과 | 확인하는 것 |
 |---|---|---|
@@ -132,7 +132,7 @@ wire-harness-ai/
 ├─ data/
 │  ├─ sample_supply_chain.csv
 │  ├─ sample_supply_chain_test.csv
-│  └─ 와이어_하네스_RAG전용_운영데이터.pdf   (문서 질문용 PDF)
+│  └─ wire_harness_rag_data.pdf   (문서 질문용 PDF)
 │
 ├─ relevance_threshold_test.py
 ├─ relevance_threshold_question_results.csv
